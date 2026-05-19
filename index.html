@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fixture Mundial 2026</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ====== HEADER ====== -->
+  <header>
+    <div class="logo">
+      <span class="logo-icono">⚽</span>
+      <div class="logo-texto">
+        <span class="logo-titulo">FIFA World Cup</span>
+        <span class="logo-sub">Estados Unidos · México · Canadá</span>
+      </div>
+    </div>
+    <div class="header-right">
+      <div class="search-box">
+        <span>🔍</span>
+        <input type="text" id="buscar" placeholder="Buscar selección..." />
+      </div>
+      <span class="sedes-badge">16 Estadios · 104 Partidos</span>
+    </div>
+  </header>
+
+  <!-- ====== HERO ====== -->
+  <section class="hero">
+    <h1>FIXTURE FASE DE GRUPOS</h1>
+    <p>11 de junio — 27 de junio de 2026</p>
+    <div class="banderas-sedes">
+      <div class="sede-chip">🇺🇸 Estados Unidos</div>
+      <div class="sede-chip">🇲🇽 México</div>
+      <div class="sede-chip">🇨🇦 Canadá</div>
+    </div>
+  </section>
+
+  <!-- ====== STATS BAR ====== -->
+  <div class="stats-bar">
+    <div class="stat-item">
+      <div class="stat-numero">48</div>
+      <div class="stat-label">Selecciones</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-numero">12</div>
+      <div class="stat-label">Grupos</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-numero">104</div>
+      <div class="stat-label">Partidos</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-numero">39</div>
+      <div class="stat-label">Días de torneo</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-numero">16</div>
+      <div class="stat-label">Estadios</div>
+    </div>
+  </div>
+
+  <!-- ====== LAYOUT PRINCIPAL ====== -->
+  <div class="main-layout">
+
+    <!-- Panel izquierdo: lista de grupos -->
+    <aside class="panel-grupos">
+      <div class="panel-titulo">— Seleccioná un grupo</div>
+      <div id="grupos-container">
+        <!-- Generado por app.js -->
+      </div>
+    </aside>
+
+    <!-- Panel derecho: fixture del grupo seleccionado -->
+    <main id="panel-fixture">
+      <div class="fixture-header">
+        <h2 id="fixture-titulo">GRUPO J — FASE DE GRUPOS</h2>
+        <span class="ronda-badge">Fase de Grupos</span>
+      </div>
+      <div id="fixture-partidos">
+        <!-- Generado por app.js -->
+      </div>
+    </main>
+
+  </div>
+
+  <!-- ====== FOOTER ====== -->
+  <footer>
+    Mundial 2026 · Fixture Fase de Grupos · Datos basados en sorteo oficial FIFA — Dic 2025
+  </footer>
+
+  <script src="app.js"></script>
+  <script src="equipos.js"></script>
+</body>
+</html>
